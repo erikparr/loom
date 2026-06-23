@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# scratch / local saves (early browser "Save As" copies)
+test/
+
+# logs & temp
+*.log
+/tmp/
